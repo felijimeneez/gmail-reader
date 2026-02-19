@@ -1,4 +1,4 @@
-# 📬 Gmail Monitor
+# 📬 Gmail Reader
 
 # 🇺🇸 ENGLISH
 
