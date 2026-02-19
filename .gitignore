@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+gmailreader/
+
+# Build
+build/
+dist/
+*.spec
+
+# Tokens
+tokens/
+*.json
+
+# Mac
+.DS_Store
